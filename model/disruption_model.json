@@ -1,0 +1,47 @@
+{
+  "model": "logistic_regression",
+  "features": [
+    "magnitude",
+    "log10_distance_km",
+    "depth_km"
+  ],
+  "mean": [
+    6.346734693877539,
+    2.2501606271948753,
+    36.74204081632654
+  ],
+  "scale": [
+    0.45030550969496436,
+    0.20174222358670713,
+    50.38913014382562
+  ],
+  "coefficients": [
+    1.3217146164869742,
+    -1.4675450153514593,
+    0.09165764427043602
+  ],
+  "intercept": -4.965460317226299,
+  "alert_thresholds": {
+    "likely": 0.5,
+    "possible": 0.15
+  },
+  "trained_on": {
+    "rows": 490,
+    "positives": 21,
+    "first_earthquake": "2011-03-09",
+    "last_earthquake": "2025-12-27",
+    "magnitude_range": [
+      6.0,
+      9.1
+    ],
+    "distance_km_range": [
+      4.6,
+      300.1
+    ],
+    "positive_magnitude_range": [
+      6.0,
+      9.1
+    ],
+    "regularisation_c": 1.0
+  }
+}
